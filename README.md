@@ -28,6 +28,7 @@
 | --- | --- | --- |
 | [scikit-complexity](https://github.com/georgedouzas/scikit-complexity) | A Python package to create and simulate complex systems. Describe a model from any science in a few lines, and it works out the mathematics, picks a solver and runs the simulation. | ![Stars](https://img.shields.io/github/stars/georgedouzas/scikit-complexity?style=flat&label=%E2%98%85) |
 | [veriphy](https://github.com/georgedouzas/veriphy) | A framework for verifying research claims. It checks each claim with the tool that can decide it, such as Lean, SageMath or the authors' own analysis script, and records what kind of evidence supports it. | ![Stars](https://img.shields.io/github/stars/georgedouzas/veriphy?style=flat&label=%E2%98%85) |
+| [paperspec](https://github.com/georgedouzas/paperspec) | Spec-driven research. A programme keeps a ledger of claims, veriphy verifies each one, and agent skills write papers from the verified claims and render them with Quarto. | ![Stars](https://img.shields.io/github/stars/georgedouzas/paperspec?style=flat&label=%E2%98%85) |
 
 ### Agents
 
