@@ -27,14 +27,14 @@
 | Project | Description | Stars |
 | --- | --- | --- |
 | [scikit-complexity](https://github.com/georgedouzas/scikit-complexity) | A Python package to create and simulate complex systems. Describe a model from any science in a few lines, and it works out the mathematics, picks a solver and runs the simulation. | ![Stars](https://img.shields.io/github/stars/georgedouzas/scikit-complexity?style=flat&label=%E2%98%85) |
-| [veriphy](https://github.com/georgedouzas/veriphy) | Certified computer algebra for Lean 4, with agent skills that turn a physics or math statement into a machine-verified proof. | ![Stars](https://img.shields.io/github/stars/georgedouzas/veriphy?style=flat&label=%E2%98%85) |
+| [veriphy](https://github.com/georgedouzas/veriphy) | A framework for verifying research claims. It checks each claim with the tool that can decide it, such as Lean, SageMath or the authors' own analysis script, and records what kind of evidence supports it. | ![Stars](https://img.shields.io/github/stars/georgedouzas/veriphy?style=flat&label=%E2%98%85) |
 
 ### Agents
 
 | Project | Description | Stars |
 | --- | --- | --- |
 | [agentorg](https://github.com/georgedouzas/agentorg) | A framework for generating multi-agent organisations powered by Claude. | ![Stars](https://img.shields.io/github/stars/georgedouzas/agentorg?style=flat&label=%E2%98%85) |
-| [mathpix-mcp](https://github.com/georgedouzas/mathpix-mcp) | MCP server for Mathpix OCR. Convert images, PDFs, and DOCX/PPTX to LaTeX and Markdown from any LLM/agent. | ![Stars](https://img.shields.io/github/stars/georgedouzas/mathpix-mcp?style=flat&label=%E2%98%85) |
+| [nous](https://github.com/georgedouzas/nous) | A deterministic superset of Python for building agents, with record-and-replay determinism. | ![Stars](https://img.shields.io/github/stars/georgedouzas/nous?style=flat&label=%E2%98%85) |
 
 ### Tooling
 
