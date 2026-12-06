@@ -21,6 +21,7 @@
 | [sports-betting](https://github.com/georgedouzas/sports-betting) | A collection of tools that makes it easy to create machine learning models for sports betting and evaluate their performance. Compatible with scikit-learn. | ![Stars](https://img.shields.io/github/stars/georgedouzas/sports-betting?style=flat&label=%E2%98%85) |
 | [imbalanced-learn-extra](https://github.com/georgedouzas/imbalanced-learn-extra) | Implementation of novel oversampling algorithms, including Geometric SMOTE, KMeans-SMOTE and other oversampling methods. | ![Stars](https://img.shields.io/github/stars/georgedouzas/imbalanced-learn-extra?style=flat&label=%E2%98%85) |
 | [scikit-ai](https://github.com/georgedouzas/scikit-ai) | Task-oriented components for text, images, audio and video with a scikit-learn API, powered by open-source models or cloud APIs. | ![Stars](https://img.shields.io/github/stars/georgedouzas/scikit-ai?style=flat&label=%E2%98%85) |
+| [scikit-theory](https://github.com/georgedouzas/scikit-theory) | A Python package for learning theory and generalisation analysis. | ![Stars](https://img.shields.io/github/stars/georgedouzas/scikit-theory?style=flat&label=%E2%98%85) |
 
 ### Scientific computing and verification
 
